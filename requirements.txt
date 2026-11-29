@@ -1,0 +1,6 @@
+streamlit>=1.38
+numpy>=1.26
+pypdf>=5.0
+pytest>=8.0
+python-dotenv>=1.0
+anthropic>=0.40
